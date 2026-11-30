@@ -15,7 +15,7 @@ Experienced in building and optimizing enterprise applications across **HRMS, Pa
 | **Experience**       | 4 Years                                                     |
 | **Primary Stack**    | .NET ·C# ·ASP .NET Core ·ADO .NET ·React ·TypeScript ·Redux |
 | **Database**         | **Microsoft SQL Server**                                    |
-| **Server**           | **IIS**                                                     |
+| **Server**           | **IIS,Linux**                                                     |
 | **Enterprise Scale** | **15,000+ Active Employees**                                |
 | **Performance**      | **60% Payroll Processing Improvement**                      |
 | **Core Domains**     | HRMS · Payroll · POS · Inventory ·E-Commerce                            |
