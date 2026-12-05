@@ -242,37 +242,6 @@ Daffodil International University (DIU)
 
 ---
 
-## GitHub Statistics
-
-\<div align="center">
-
-\<img src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A-amirul&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A-amirul\&theme=github_dark)" width="32%" /> \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A-amirul&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A-amirul\&theme=github_dark)" width="32%" /> \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=A-amirul&theme=github_dark&utcOffset=6](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=A-amirul\&theme=github_dark\&utcOffset=6)" width="32%" />
-
-\<br/>\<br/>
-
-\<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A-amirul&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A-amirul\&theme=github_dark)" width="98%" />
-
-\</div>
-
----
-
-## Connect With Me
-
-\<p align="left">
-\<a href="[https://github.com/A-amirul](https://github.com/A-amirul)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/md-amirul-islam-518a2b261/](https://www.linkedin.com/in/md-amirul-islam-518a2b261/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\</p>
-
----
-
-\<div align="center">
-
-**C# | ASP.NET Core | SQL Server | PostgreSQL | MongoDB | React.js | TypeScript**
-
 *Building scalable enterprise applications and solving real-world business problems.*
 
 \</div>
